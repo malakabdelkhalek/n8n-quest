@@ -1,0 +1,14 @@
+name: Validate content
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that content.json is valid
+        run: python3 -c "import json; d = json.load(open('content.json', encoding='utf-8')); print('content.json is valid JSON')"
