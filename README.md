@@ -1,5 +1,7 @@
 # n8n Quest
 
+[![Validate content](https://github.com/malakabdelkhalek/n8n-quest/actions/workflows/validate-content.yml/badge.svg)](https://github.com/malakabdelkhalek/n8n-quest/actions/workflows/validate-content.yml)
+
 A gamified study app for the four free courses in the official [n8n Academy](https://learn.n8n.io):
 
 - **QS101** Quickstart
